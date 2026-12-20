@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T03:26:11.832129+00:00",
+  "generated_at": "2026-12-20T03:06:58.639954+00:00",
   "competitions": [
     {
       "id": "1",
@@ -1928,7 +1928,7 @@
       "competition_id": "13",
       "name": "信息安全竞赛",
       "full_name": "全国大学生信息安全竞赛",
-      "count": 17,
+      "count": 19,
       "range_start": "2026-07-20",
       "range_end": "2026-12-18",
       "messages": [
@@ -2081,6 +2081,26 @@
           "ends_at": null,
           "status": "unverified",
           "source_url": "http://www.ciscn.cn/announcement/view/425"
+        },
+        {
+          "id": 189,
+          "title": "第二十届全国大学生信息安全竞赛（创新实践能力赛）暨第四届“长城杯”网数智安全大赛（防护赛）参赛规程",
+          "event_type": "other",
+          "event_label": "其他节点",
+          "starts_at": "2026-12-18T00:00:00+00:00",
+          "ends_at": null,
+          "status": "unverified",
+          "source_url": "http://www.ciscn.cn/announcement/view/427"
+        },
+        {
+          "id": 188,
+          "title": "第二十届全国大学生信息安全竞赛（创新实践能力赛）暨第四届“长城杯”网数智安全大赛（防护赛）初赛技术文件",
+          "event_type": "other",
+          "event_label": "其他节点",
+          "starts_at": "2026-12-18T00:00:00+00:00",
+          "ends_at": null,
+          "status": "unverified",
+          "source_url": "http://www.ciscn.cn/announcement/view/428"
         },
         {
           "id": 187,
@@ -4695,6 +4715,30 @@
       "source_url": "https://www.fwwb.org.cn/news/show/666"
     },
     {
+      "id": 189,
+      "competition_id": "13",
+      "competition_name": "信息安全竞赛",
+      "title": "第二十届全国大学生信息安全竞赛（创新实践能力赛）暨第四届“长城杯”网数智安全大赛（防护赛）参赛规程",
+      "event_type": "other",
+      "event_label": "其他节点",
+      "starts_at": "2026-12-18T00:00:00+00:00",
+      "ends_at": null,
+      "status": "unverified",
+      "source_url": "http://www.ciscn.cn/announcement/view/427"
+    },
+    {
+      "id": 188,
+      "competition_id": "13",
+      "competition_name": "信息安全竞赛",
+      "title": "第二十届全国大学生信息安全竞赛（创新实践能力赛）暨第四届“长城杯”网数智安全大赛（防护赛）初赛技术文件",
+      "event_type": "other",
+      "event_label": "其他节点",
+      "starts_at": "2026-12-18T00:00:00+00:00",
+      "ends_at": null,
+      "status": "unverified",
+      "source_url": "http://www.ciscn.cn/announcement/view/428"
+    },
+    {
       "id": 187,
       "competition_id": "13",
       "competition_name": "信息安全竞赛",
@@ -4733,7 +4777,7 @@
   ],
   "grades": {
     "portal_url": "https://v45lmyn1.yichafen.com/",
-    "checked_at": "2026-12-19T03:26:14Z",
+    "checked_at": "2026-12-20T03:07:03Z",
     "latest_published_at": null,
     "has_recent": false,
     "notices": []
