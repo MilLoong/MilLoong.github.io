@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T04:20:27.647210+00:00",
+  "generated_at": "2026-12-24T04:26:56.910735+00:00",
   "competitions": [
     {
       "id": "1",
@@ -2428,9 +2428,9 @@
       "competition_id": "23",
       "name": "服务外包大赛",
       "full_name": "中国大学生服务外包创新创业大赛",
-      "count": 9,
+      "count": 10,
       "range_start": "2026-01-11",
-      "range_end": "2026-11-20",
+      "range_end": "2026-12-23",
       "messages": [
         {
           "id": 82,
@@ -2521,6 +2521,16 @@
           "ends_at": null,
           "status": "unverified",
           "source_url": "https://www.fwwb.org.cn/news/show/666"
+        },
+        {
+          "id": 192,
+          "title": "随着AI应用加速落地，FDE（前沿部署工程师）人才需求持续升温，智能体主机也正成为AI应用创新的重要载体。顺应这一发展趋势，AMD将参与第十八届中国大学生服务外包创新创业大赛A类企业命题，聚焦以端侧AI驱动的真实场景Agent（智能体）应用开发。欢迎同学们届时积极组队、踊跃报名，让创意走出纸面，在端侧AI的开发实践中探索无限可能！算力有支持，创新更安心AMD将通过锐龙AIMax系列智能体主机或AM",
+          "event_type": "other",
+          "event_label": "其他节点",
+          "starts_at": "2026-12-23T00:00:00+00:00",
+          "ends_at": null,
+          "status": "unverified",
+          "source_url": "https://www.fwwb.org.cn/news/show/667"
         }
       ]
     }
@@ -4807,6 +4817,18 @@
       "source_url": "http://www.ciscn.cn/announcement/view/428"
     },
     {
+      "id": 192,
+      "competition_id": "23",
+      "competition_name": "服务外包大赛",
+      "title": "随着AI应用加速落地，FDE（前沿部署工程师）人才需求持续升温，智能体主机也正成为AI应用创新的重要载体。顺应这一发展趋势，AMD将参与第十八届中国大学生服务外包创新创业大赛A类企业命题，聚焦以端侧AI驱动的真实场景Agent（智能体）应用开发。欢迎同学们届时积极组队、踊跃报名，让创意走出纸面，在端侧AI的开发实践中探索无限可能！算力有支持，创新更安心AMD将通过锐龙AIMax系列智能体主机或AM",
+      "event_type": "other",
+      "event_label": "其他节点",
+      "starts_at": "2026-12-23T00:00:00+00:00",
+      "ends_at": null,
+      "status": "unverified",
+      "source_url": "https://www.fwwb.org.cn/news/show/667"
+    },
+    {
       "id": 69,
       "competition_id": "17",
       "competition_name": "工程实践创新大赛",
@@ -4821,7 +4843,7 @@
   ],
   "grades": {
     "portal_url": "https://v45lmyn1.yichafen.com/",
-    "checked_at": "2026-12-23T04:20:29Z",
+    "checked_at": "2026-12-24T04:26:58Z",
     "latest_published_at": null,
     "has_recent": false,
     "notices": []
