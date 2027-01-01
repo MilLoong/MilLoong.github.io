@@ -567,39 +567,6 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:计算机设计大赛 · 材料/作品截止
-DTSTART;VALUE=DATE:20260417
-UID:milestone-17@uestc-baoyan-radar
-DESCRIPTION:状态: unverified\n置信度: 0.85\n官方链接: https://jsj
- ds.blcu.edu.cn/info/1045/2013.htm\n证据: 4C2026参赛作品提交要求
- （4月17日）
-URL:https://jsjds.blcu.edu.cn/info/1045/2013.htm
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:提醒: 计算机设计大赛 材料/作品截止（提前 30 
- 天）
-TRIGGER:-P30D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:提醒: 计算机设计大赛 材料/作品截止（提前 14 
- 天）
-TRIGGER:-P14D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:提醒: 计算机设计大赛 材料/作品截止（提前 7 
- 天）
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:提醒: 计算机设计大赛 材料/作品截止（提前 1 
- 天）
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:挑战杯学术竞赛 · 报名开始
 DTSTART;VALUE=DATE:20260530
 DTEND;VALUE=DATE:20260630
@@ -628,37 +595,6 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:提醒: 挑战杯学术竞赛 报名开始（提前 1 天）
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:工程实践创新大赛 · 决赛
-DTSTART;VALUE=DATE:20260601
-UID:milestone-71@uestc-baoyan-radar
-DESCRIPTION:状态: unverified\n置信度: 0.85\n官方链接: https://www
- .gcxl.edu.cn/info/1049/1661.htm\n证据: 6:30 ～ 17:30 闭幕式 注： 
- ① 6 月 1 日 12:30 ，机器人决赛队每队一名选手在体育馆
- 副馆检录处检录取车，统一乘车抵赛场，其余选手自行
- 前往竞赛社
-URL:https://www.gcxl.edu.cn/info/1049/1661.htm
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:提醒: 工程实践创新大赛 决赛（提前 30 天）
-TRIGGER:-P30D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:提醒: 工程实践创新大赛 决赛（提前 14 天）
-TRIGGER:-P14D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:提醒: 工程实践创新大赛 决赛（提前 7 天）
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:提醒: 工程实践创新大赛 决赛（提前 1 天）
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
@@ -880,37 +816,6 @@ TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:信息安全竞赛 · 决赛
-DTSTART;VALUE=DATE:20260829
-UID:milestone-79@uestc-baoyan-radar
-DESCRIPTION:状态: unverified\n置信度: 0.85\n官方链接: http://www.
- ciscn.cn/announcement/view/422\n证据: 库 首页 公告列表 公告详
- 情 第十九届全国大学生信息安全竞赛（创新实践能力赛
- ）总决赛暨颁奖仪式在齐鲁工业大学（山东省科学院）
- 顺利举行 8月29日至30日，第十九届全
-URL:http://www.ciscn.cn/announcement/view/422
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:提醒: 信息安全竞赛 决赛（提前 30 天）
-TRIGGER:-P30D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:提醒: 信息安全竞赛 决赛（提前 14 天）
-TRIGGER:-P14D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:提醒: 信息安全竞赛 决赛（提前 7 天）
-TRIGGER:-P7D
-END:VALARM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:提醒: 信息安全竞赛 决赛（提前 1 天）
-TRIGGER:-P1D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:计算机设计大赛 · 获奖公布
 DTSTART;VALUE=DATE:20260901
 UID:milestone-7@uestc-baoyan-radar
@@ -969,6 +874,101 @@ END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:提醒: 计算机设计大赛 获奖公布（提前 1 天）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:计算机设计大赛 · 材料/作品截止
+DTSTART;VALUE=DATE:20270417
+UID:milestone-17@uestc-baoyan-radar
+DESCRIPTION:状态: unverified\n置信度: 0.85\n官方链接: https://jsj
+ ds.blcu.edu.cn/info/1045/2013.htm\n证据: 4C2026参赛作品提交要求
+ （4月17日）
+URL:https://jsjds.blcu.edu.cn/info/1045/2013.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:提醒: 计算机设计大赛 材料/作品截止（提前 30 
+ 天）
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:提醒: 计算机设计大赛 材料/作品截止（提前 14 
+ 天）
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:提醒: 计算机设计大赛 材料/作品截止（提前 7 
+ 天）
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:提醒: 计算机设计大赛 材料/作品截止（提前 1 
+ 天）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:工程实践创新大赛 · 决赛
+DTSTART;VALUE=DATE:20270601
+UID:milestone-71@uestc-baoyan-radar
+DESCRIPTION:状态: unverified\n置信度: 0.85\n官方链接: https://www
+ .gcxl.edu.cn/info/1049/1661.htm\n证据: 6:30 ～ 17:30 闭幕式 注： 
+ ① 6 月 1 日 12:30 ，机器人决赛队每队一名选手在体育馆
+ 副馆检录处检录取车，统一乘车抵赛场，其余选手自行
+ 前往竞赛社
+URL:https://www.gcxl.edu.cn/info/1049/1661.htm
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:提醒: 工程实践创新大赛 决赛（提前 30 天）
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:提醒: 工程实践创新大赛 决赛（提前 14 天）
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:提醒: 工程实践创新大赛 决赛（提前 7 天）
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:提醒: 工程实践创新大赛 决赛（提前 1 天）
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:信息安全竞赛 · 决赛
+DTSTART;VALUE=DATE:20270829
+UID:milestone-79@uestc-baoyan-radar
+DESCRIPTION:状态: unverified\n置信度: 0.85\n官方链接: http://www.
+ ciscn.cn/announcement/view/422\n证据: 库 首页 公告列表 公告详
+ 情 第十九届全国大学生信息安全竞赛（创新实践能力赛
+ ）总决赛暨颁奖仪式在齐鲁工业大学（山东省科学院）
+ 顺利举行 8月29日至30日，第十九届全
+URL:http://www.ciscn.cn/announcement/view/422
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:提醒: 信息安全竞赛 决赛（提前 30 天）
+TRIGGER:-P30D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:提醒: 信息安全竞赛 决赛（提前 14 天）
+TRIGGER:-P14D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:提醒: 信息安全竞赛 决赛（提前 7 天）
+TRIGGER:-P7D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:提醒: 信息安全竞赛 决赛（提前 1 天）
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT

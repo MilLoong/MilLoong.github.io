@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:39:35.284773+00:00",
+  "generated_at": "2027-01-01T04:55:31.643506+00:00",
   "competitions": [
     {
       "id": "1",
@@ -1930,7 +1930,7 @@
       "full_name": "全国大学生信息安全竞赛",
       "count": 21,
       "range_start": "2026-07-20",
-      "range_end": "2026-12-18",
+      "range_end": "2027-08-29",
       "messages": [
         {
           "id": 78,
@@ -2021,16 +2021,6 @@
           "ends_at": null,
           "status": "unverified",
           "source_url": "http://www.ciscn.cn/announcement/view/421"
-        },
-        {
-          "id": 79,
-          "title": "第十九届全国大学生信息安全竞赛（创新实践能力赛）总决赛暨颁奖仪式在齐鲁工业大学（山东省科学院）顺利举行",
-          "event_type": "final",
-          "event_label": "决赛",
-          "starts_at": "2026-08-29T00:00:00+00:00",
-          "ends_at": null,
-          "status": "unverified",
-          "source_url": "http://www.ciscn.cn/announcement/view/422"
         },
         {
           "id": 84,
@@ -2141,6 +2131,16 @@
           "ends_at": null,
           "status": "unverified",
           "source_url": "http://www.ciscn.cn/announcement/view/428"
+        },
+        {
+          "id": 79,
+          "title": "第十九届全国大学生信息安全竞赛（创新实践能力赛）总决赛暨颁奖仪式在齐鲁工业大学（山东省科学院）顺利举行",
+          "event_type": "final",
+          "event_label": "决赛",
+          "starts_at": "2027-08-29T00:00:00+00:00",
+          "ends_at": null,
+          "status": "unverified",
+          "source_url": "http://www.ciscn.cn/announcement/view/422"
         }
       ]
     },
@@ -2150,7 +2150,7 @@
       "full_name": "中国大学生工程实践与创新能力大赛",
       "count": 4,
       "range_start": "2019-05-20",
-      "range_end": "2026-06-01",
+      "range_end": "2027-06-01",
       "messages": [
         {
           "id": 70,
@@ -2177,8 +2177,8 @@
           "title": "第六届全国大学生工程训练综合能力竞赛-赛程安排 (点击： )",
           "event_type": "final",
           "event_label": "决赛",
-          "starts_at": "2026-06-01T00:00:00+00:00",
-          "ends_at": "2026-06-01T00:00:00+00:00",
+          "starts_at": "2027-06-01T00:00:00+00:00",
+          "ends_at": "2027-06-01T00:00:00+00:00",
           "status": "unverified",
           "source_url": "https://www.gcxl.edu.cn/info/1049/1661.htm"
         },
@@ -2200,7 +2200,7 @@
       "full_name": "中国大学生计算机设计大赛",
       "count": 22,
       "range_start": "2025-09-27",
-      "range_end": "2026-11-08",
+      "range_end": "2027-04-17",
       "messages": [
         {
           "id": 99,
@@ -2239,16 +2239,6 @@
           "event_label": "其他节点",
           "starts_at": "2026-04-17T00:00:00+00:00",
           "ends_at": null,
-          "status": "unverified",
-          "source_url": "https://jsjds.blcu.edu.cn/info/1045/2013.htm"
-        },
-        {
-          "id": 17,
-          "title": "4C2026参赛作品提交要求（4月17日）",
-          "event_type": "material_deadline",
-          "event_label": "材料/作品截止",
-          "starts_at": "2026-04-17T00:00:00+00:00",
-          "ends_at": "2026-04-17T00:00:00+00:00",
           "status": "unverified",
           "source_url": "https://jsjds.blcu.edu.cn/info/1045/2013.htm"
         },
@@ -2421,6 +2411,16 @@
           "ends_at": null,
           "status": "unverified",
           "source_url": "https://jsjds.blcu.edu.cn/info/1041/2954.htm"
+        },
+        {
+          "id": 17,
+          "title": "4C2026参赛作品提交要求（4月17日）",
+          "event_type": "material_deadline",
+          "event_label": "材料/作品截止",
+          "starts_at": "2027-04-17T00:00:00+00:00",
+          "ends_at": "2027-04-17T00:00:00+00:00",
+          "status": "unverified",
+          "source_url": "https://jsjds.blcu.edu.cn/info/1045/2013.htm"
         }
       ]
     },
@@ -2977,18 +2977,6 @@
       "source_url": "https://jsjds.blcu.edu.cn/info/1045/2013.htm"
     },
     {
-      "id": 17,
-      "competition_id": "21",
-      "competition_name": "计算机设计大赛",
-      "title": "4C2026参赛作品提交要求（4月17日）",
-      "event_type": "material_deadline",
-      "event_label": "材料/作品截止",
-      "starts_at": "2026-04-17T00:00:00+00:00",
-      "ends_at": "2026-04-17T00:00:00+00:00",
-      "status": "unverified",
-      "source_url": "https://jsjds.blcu.edu.cn/info/1045/2013.htm"
-    },
-    {
       "id": 56,
       "competition_id": "2",
       "competition_name": "挑战杯学术竞赛",
@@ -3095,18 +3083,6 @@
       "ends_at": "2026-06-30T00:00:00+00:00",
       "status": "unverified",
       "source_url": "https://www.tiaozhanbei.net/article/15836/"
-    },
-    {
-      "id": 71,
-      "competition_id": "17",
-      "competition_name": "工程实践创新大赛",
-      "title": "第六届全国大学生工程训练综合能力竞赛-赛程安排 (点击： )",
-      "event_type": "final",
-      "event_label": "决赛",
-      "starts_at": "2026-06-01T00:00:00+00:00",
-      "ends_at": "2026-06-01T00:00:00+00:00",
-      "status": "unverified",
-      "source_url": "https://www.gcxl.edu.cn/info/1049/1661.htm"
     },
     {
       "id": 48,
@@ -3719,18 +3695,6 @@
       "ends_at": null,
       "status": "unverified",
       "source_url": "http://www.ciscn.cn/announcement/view/421"
-    },
-    {
-      "id": 79,
-      "competition_id": "13",
-      "competition_name": "信息安全竞赛",
-      "title": "第十九届全国大学生信息安全竞赛（创新实践能力赛）总决赛暨颁奖仪式在齐鲁工业大学（山东省科学院）顺利举行",
-      "event_type": "final",
-      "event_label": "决赛",
-      "starts_at": "2026-08-29T00:00:00+00:00",
-      "ends_at": null,
-      "status": "unverified",
-      "source_url": "http://www.ciscn.cn/announcement/view/422"
     },
     {
       "id": 98,
@@ -4873,6 +4837,42 @@
       "source_url": "https://www.fwwb.org.cn/news/show/667"
     },
     {
+      "id": 17,
+      "competition_id": "21",
+      "competition_name": "计算机设计大赛",
+      "title": "4C2026参赛作品提交要求（4月17日）",
+      "event_type": "material_deadline",
+      "event_label": "材料/作品截止",
+      "starts_at": "2027-04-17T00:00:00+00:00",
+      "ends_at": "2027-04-17T00:00:00+00:00",
+      "status": "unverified",
+      "source_url": "https://jsjds.blcu.edu.cn/info/1045/2013.htm"
+    },
+    {
+      "id": 71,
+      "competition_id": "17",
+      "competition_name": "工程实践创新大赛",
+      "title": "第六届全国大学生工程训练综合能力竞赛-赛程安排 (点击： )",
+      "event_type": "final",
+      "event_label": "决赛",
+      "starts_at": "2027-06-01T00:00:00+00:00",
+      "ends_at": "2027-06-01T00:00:00+00:00",
+      "status": "unverified",
+      "source_url": "https://www.gcxl.edu.cn/info/1049/1661.htm"
+    },
+    {
+      "id": 79,
+      "competition_id": "13",
+      "competition_name": "信息安全竞赛",
+      "title": "第十九届全国大学生信息安全竞赛（创新实践能力赛）总决赛暨颁奖仪式在齐鲁工业大学（山东省科学院）顺利举行",
+      "event_type": "final",
+      "event_label": "决赛",
+      "starts_at": "2027-08-29T00:00:00+00:00",
+      "ends_at": null,
+      "status": "unverified",
+      "source_url": "http://www.ciscn.cn/announcement/view/422"
+    },
+    {
       "id": 69,
       "competition_id": "17",
       "competition_name": "工程实践创新大赛",
@@ -4887,7 +4887,7 @@
   ],
   "grades": {
     "portal_url": "https://v45lmyn1.yichafen.com/",
-    "checked_at": "2026-12-31T04:39:36Z",
+    "checked_at": "2027-01-01T04:55:32Z",
     "latest_published_at": null,
     "has_recent": false,
     "notices": []
