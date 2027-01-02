@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:55:31.643506+00:00",
+  "generated_at": "2027-01-02T04:23:26.237656+00:00",
   "competitions": [
     {
       "id": "1",
@@ -2198,7 +2198,7 @@
       "competition_id": "21",
       "name": "计算机设计大赛",
       "full_name": "中国大学生计算机设计大赛",
-      "count": 22,
+      "count": 23,
       "range_start": "2025-09-27",
       "range_end": "2027-04-17",
       "messages": [
@@ -2411,6 +2411,16 @@
           "ends_at": null,
           "status": "unverified",
           "source_url": "https://jsjds.blcu.edu.cn/info/1041/2954.htm"
+        },
+        {
+          "id": 195,
+          "title": "01-01 .2027 4C2027通知",
+          "event_type": "other",
+          "event_label": "其他节点",
+          "starts_at": "2027-01-01T00:00:00+00:00",
+          "ends_at": null,
+          "status": "unverified",
+          "source_url": "https://jsjds.blcu.edu.cn/info/1041/2964.htm"
         },
         {
           "id": 17,
@@ -4837,6 +4847,18 @@
       "source_url": "https://www.fwwb.org.cn/news/show/667"
     },
     {
+      "id": 195,
+      "competition_id": "21",
+      "competition_name": "计算机设计大赛",
+      "title": "01-01 .2027 4C2027通知",
+      "event_type": "other",
+      "event_label": "其他节点",
+      "starts_at": "2027-01-01T00:00:00+00:00",
+      "ends_at": null,
+      "status": "unverified",
+      "source_url": "https://jsjds.blcu.edu.cn/info/1041/2964.htm"
+    },
+    {
       "id": 17,
       "competition_id": "21",
       "competition_name": "计算机设计大赛",
@@ -4887,7 +4909,7 @@
   ],
   "grades": {
     "portal_url": "https://v45lmyn1.yichafen.com/",
-    "checked_at": "2027-01-01T04:55:32Z",
+    "checked_at": "2027-01-02T04:23:28Z",
     "latest_published_at": null,
     "has_recent": false,
     "notices": []
